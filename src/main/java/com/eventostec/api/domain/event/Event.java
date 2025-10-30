@@ -1,6 +1,5 @@
 package com.eventostec.api.domain.event;
 
-
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.Id;
@@ -19,7 +18,6 @@ import java.util.UUID;
 @Getter
 @NoArgsConstructor
 @AllArgsConstructor
-
 public class Event {
 
     @Id
@@ -32,9 +30,9 @@ public class Event {
 
     private String imageUrl;
 
+    private String eventUrl;
+
     private Boolean remote;
 
     private Date date;
-
-
 }
